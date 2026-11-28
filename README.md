@@ -10,7 +10,7 @@ Environnement Kali/Debian protégé (PEP 668) -> on utilise un environnement vir
 déjà créé dans ce dossier (`.venv/`). Pour (re)créer ou mettre à jour :
 
 ```bash
-cd lattice-crypto-lab
+cd Lattice_LWE-Mini-Kyber
 python3 -m venv .venv
 source .venv/bin/activate
 pip install numpy matplotlib jupyter nbconvert ecdsa sympy
@@ -30,7 +30,7 @@ docker pull sagemath/sagemath:latest
 **Activer l'environnement** (à faire à chaque nouvelle session de terminal) :
 
 ```bash
-cd lattice-crypto-lab
+cd Lattice_LWE-Mini-Kyber
 source .venv/bin/activate
 ```
 
@@ -64,7 +64,7 @@ docker run --rm -v /tmp:/tmp sagemath/sagemath:latest sage /tmp/mon_script.sage
 ## Structure
 
 ```text
-lattice-crypto-lab/
+Lattice_LWE-Mini-Kyber/
 ├── .venv/                  environnement virtuel Python (non versionné)
 ├── 00_fondations/          Phase 1 -- rappels (voir "Avancement" ci-dessous)
 │   ├── 00_fondations.ipynb
