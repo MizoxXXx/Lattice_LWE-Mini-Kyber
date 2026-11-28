@@ -206,5 +206,3 @@ Tout suit exactement la méthode demandée en section 5 du plan de projet.
 
 **Statut global : les 6 phases du plan de projet sont terminées, y compris l'objectif avancé
 (Phase 5, HNP + LLL).**
-#   L a t t i c e _ L W E - M i n i - K y b e r  
- 
